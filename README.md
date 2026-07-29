@@ -1,4 +1,3 @@
-```markdown
 # Hi, I'm Harrine S 👋
 
 ## 🚀 About Me
@@ -109,4 +108,3 @@ Passionate about writing clean code, solving real-world problems, and continuous
 ## 💡 Quote
 
 > "Build. Break. Learn. Improve. Repeat."
-```
